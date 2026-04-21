@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luna Band Ring — Silver Jewels</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+
+<nav class="navbar light-nav light" id="navbar">
+  <a href="index.html" class="nav-logo">Silver<span>Jewels</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="nav-dropdown">
+      <a href="products.html" class="active">Products <i class="fas fa-chevron-down" style="font-size:.6rem;margin-left:4px;"></i></a>
+      <div class="dropdown-menu">
+        <a href="products.html?cat=rings">Rings</a>
+        <a href="products.html?cat=bracelets">Bracelets</a>
+        <a href="products.html?cat=chains">Chains</a>
+        <a href="products.html?cat=panjzaab">Panjzaab</a>
+        <a href="products.html?cat=necklaces">Necklaces</a>
+      </div>
+    </li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="nav-icon cart-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count" style="display:none;">0</span></a>
+  </div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</div>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb" style="background:var(--white);margin-top:60px;">
+  <a href="index.html">Home</a><span>/</span><a href="products.html">Products</a><span>/</span><span id="breadcrumb-name">Luna Band Ring</span>
+</div>
+
+<!-- PRODUCT DETAIL -->
+<div class="product-detail">
+  <div class="product-detail-grid" id="productDetailGrid">
+
+    <!-- GALLERY -->
+    <div class="product-gallery reveal">
+      <img class="product-main-img" id="mainImg"
+        src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&q=80" alt="Product">
+      <div class="product-thumbs" id="thumbs">
+        <img class="product-thumb active" src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=200&q=80" alt="View 1">
+        <img class="product-thumb" src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=200&q=80" alt="View 2">
+        <img class="product-thumb" src="https://images.unsplash.com/photo-1492219408393-f1e4b81a0e33?w=200&q=80" alt="View 3">
+        <img class="product-thumb" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=200&q=80" alt="View 4">
+      </div>
+    </div>
+
+    <!-- INFO -->
+    <div class="product-detail-info reveal reveal-delay-1">
+      <div class="product-detail-cat" id="detailCat">Rings</div>
+      <h1 class="product-detail-name" id="detailName">Luna Band Ring</h1>
+
+      <div class="product-detail-price">
+        <span id="detailPrice">Rs 2,800</span>
+        <span class="old" id="detailOld">Rs 3,500</span>
+      </div>
+
+      <!-- SIZE -->
+      <div class="product-size-label">Select Size</div>
+      <div class="size-options">
+        <button class="size-btn active">XS / 5</button>
+        <button class="size-btn">S / 6</button>
+        <button class="size-btn">M / 7</button>
+        <button class="size-btn">L / 8</button>
+        <button class="size-btn">XL / 9</button>
+      </div>
+
+      <!-- QTY -->
+      <div class="qty-selector">
+        <span style="font-size:.72rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-mid);">Qty</span>
+        <div class="qty-control">
+          <button class="detail-qty-minus">−</button>
+          <span class="detail-qty-display">1</span>
+          <button class="detail-qty-plus">+</button>
+        </div>
+      </div>
+
+      <!-- ADD TO CART -->
+      <div class="add-to-cart-main">
+        <button class="btn btn-primary" id="addToCartBtn" style="cursor:pointer;">
+          <span><i class="fas fa-shopping-bag" style="margin-right:8px;"></i>Add to Cart</span>
+        </button>
+        <a href="https://wa.me/923001234567?text=I'm interested in Luna Band Ring" target="_blank" class="btn btn-outline" style="background:#25D366;color:white;border-color:#25D366;text-align:center;">
+          <i class="fab fa-whatsapp" style="margin-right:6px;"></i>Order via WhatsApp
+        </a>
+      </div>
+
+      <!-- META -->
+      <div class="product-meta">
+        <div class="product-meta-row"><span>Material</span><span>925 Sterling Silver</span></div>
+        <div class="product-meta-row"><span>Weight</span><span>3.2 grams</span></div>
+        <div class="product-meta-row"><span>Finish</span><span>High Polish</span></div>
+        <div class="product-meta-row"><span>SKU</span><span id="detailSKU">SJ-R001</span></div>
+        <div class="product-meta-row"><span>Availability</span><span style="color:#27ae60;font-weight:500;">In Stock</span></div>
+      </div>
+
+      <!-- DESCRIPTION -->
+      <div class="product-desc-section">
+        <h4>About This Piece</h4>
+        <p id="detailDesc">The Luna Band Ring is a celebration of minimalist elegance. Crafted from solid 925 sterling silver, its smooth polished surface catches the light beautifully, making it a versatile piece for everyday wear or special occasions. The gently tapered band sits comfortably on the finger and pairs beautifully with other stacked rings from our collection.</p>
+        <p style="margin-top:1rem;">Each ring is individually crafted and hallmarked by our silversmiths in Multan, ensuring that no two pieces are exactly alike. Comes in a branded gift box.</p>
+      </div>
+
+      <!-- SHIPPING INFO -->
+      <div style="margin-top:2rem;padding:1.5rem;background:var(--ivory-dark);display:flex;flex-direction:column;gap:.8rem;">
+        <div style="display:flex;gap:.8rem;align-items:center;font-size:.82rem;color:var(--text-mid);">
+          <i class="fas fa-truck-fast" style="color:var(--gold);width:16px;"></i>
+          Free shipping on orders over Rs 3,000
+        </div>
+        <div style="display:flex;gap:.8rem;align-items:center;font-size:.82rem;color:var(--text-mid);">
+          <i class="fas fa-rotate-left" style="color:var(--gold);width:16px;"></i>
+          30-day hassle-free returns
+        </div>
+        <div style="display:flex;gap:.8rem;align-items:center;font-size:.82rem;color:var(--text-mid);">
+          <i class="fas fa-shield-halved" style="color:var(--gold);width:16px;"></i>
+          925 sterling silver certified & hallmarked
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SUGGESTIONS -->
+<section class="section suggestions">
+  <div class="section-header reveal">
+    <span class="section-eyebrow">You May Also Like</span>
+    <h2 class="section-title">Similar Pieces</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="products-grid">
+    <div class="product-card reveal" data-cat="rings" data-id="r02" data-name="Twisted Stack Ring" data-price="1900">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80" alt="Twisted Ring">
+        <button class="product-wishlist"><i class="fas fa-heart"></i></button>
+        <div class="product-actions">
+          <a href="product-detail.html?id=r02" class="product-action-btn"><i class="fas fa-eye"></i> View</a>
+          <button class="product-action-btn add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Rings</div>
+        <div class="product-name">Twisted Stack Ring</div>
+        <div class="product-price"><span class="price-current">Rs 1,900</span></div>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1" data-cat="rings" data-id="r03" data-name="Floral Signet Ring" data-price="3200">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1492219408393-f1e4b81a0e33?w=600&q=80" alt="Signet Ring">
+        <button class="product-wishlist"><i class="fas fa-heart"></i></button>
+        <div class="product-actions">
+          <a href="product-detail.html?id=r03" class="product-action-btn"><i class="fas fa-eye"></i> View</a>
+          <button class="product-action-btn add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Rings</div>
+        <div class="product-name">Floral Signet Ring</div>
+        <div class="product-price"><span class="price-current">Rs 3,200</span></div>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2" data-cat="necklaces" data-id="n01" data-name="Crescent Moon Necklace" data-price="4200">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80" alt="Crescent Necklace">
+        <button class="product-wishlist"><i class="fas fa-heart"></i></button>
+        <div class="product-actions">
+          <a href="product-detail.html?id=n01" class="product-action-btn"><i class="fas fa-eye"></i> View</a>
+          <button class="product-action-btn add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Necklaces</div>
+        <div class="product-name">Crescent Moon Necklace</div>
+        <div class="product-price"><span class="price-current">Rs 4,200</span></div>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-3" data-cat="bracelets" data-id="b01" data-name="Woven Chain Bracelet" data-price="3500">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600&q=80" alt="Bracelet">
+        <button class="product-wishlist"><i class="fas fa-heart"></i></button>
+        <div class="product-actions">
+          <a href="product-detail.html?id=b01" class="product-action-btn"><i class="fas fa-eye"></i> View</a>
+          <button class="product-action-btn add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Bracelets</div>
+        <div class="product-name">Woven Chain Bracelet</div>
+        <div class="product-price"><span class="price-current">Rs 3,500</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">Silver<span>Jewels</span></div>
+      <p class="footer-about">Handcrafted sterling silver jewellery rooted in South Asian tradition.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/923001234567" class="social-link"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
+    </div>
+    <div>
+      <div class="footer-col-title">Collections</div>
+      <div class="footer-links"><a href="products.html?cat=rings">Rings</a><a href="products.html?cat=bracelets">Bracelets</a><a href="products.html?cat=chains">Chains</a><a href="products.html?cat=panjzaab">Panjzaab</a><a href="products.html?cat=necklaces">Necklaces</a></div>
+    </div>
+    <div>
+      <div class="footer-col-title">Get In Touch</div>
+      <div class="footer-contact-item"><i class="fas fa-location-dot"></i><span>Hussain Agahi Bazaar, Multan</span></div>
+      <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+92 300 123 4567</span></div>
+      <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>hello@silverjewels.pk</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 SilverJewels. All rights reserved.</div>
+    <div class="footer-bottom-links"><a href="privacy.html">Privacy Policy</a><a href="#">Terms</a></div>
+  </div>
+</footer>
+
+<div class="cart-overlay"></div>
+<div class="cart-sidebar">
+  <div class="cart-header"><div class="cart-title">Your Cart</div><button class="cart-close"><i class="fas fa-xmark"></i></button></div>
+  <div class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-subtotal"><span>Subtotal</span><span class="cart-subtotal-amount">Rs 0</span></div>
+    <a href="#" class="cart-checkout">Proceed to Checkout</a>
+  </div>
+</div>
+
+<div class="whatsapp-float">
+  <span class="whatsapp-tooltip">Chat with us</span>
+  <a href="https://wa.me/923001234567" target="_blank" class="whatsapp-btn"><i class="fab fa-whatsapp"></i></a>
+</div>
+<div class="toast-container"></div>
+
+<script src="main.js"></script>
+<script>
+// Product data catalogue — extend as needed
+const PRODUCTS = {
+  r01: { name:'Luna Band Ring', cat:'Rings', price:2800, old:3500, sku:'SJ-R001',
+    desc:'The Luna Band Ring is a celebration of minimalist elegance. Crafted from solid 925 sterling silver, its smooth polished surface catches the light beautifully, making it a versatile piece for everyday wear or special occasions. Each ring is individually crafted and hallmarked by our silversmiths in Multan.',
+    imgs:['https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&q=80','https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=200&q=80','https://images.unsplash.com/photo-1492219408393-f1e4b81a0e33?w=200&q=80','https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=200&q=80'],
+    sizes:['XS / 5','S / 6','M / 7','L / 8','XL / 9'], weight:'3.2g' },
+  r02: { name:'Twisted Stack Ring', cat:'Rings', price:1900, sku:'SJ-R002',
+    desc:'A sleek twisted-rope design perfect for stacking. Made from 925 sterling silver with an oxidised finish that highlights the texture. Lightweight and comfortable for all-day wear.',
+    imgs:['https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80','https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=200&q=80','https://images.unsplash.com/photo-1492219408393-f1e4b81a0e33?w=200&q=80'],
+    sizes:['XS / 5','S / 6','M / 7','L / 8'], weight:'2.1g' },
+  r03: { name:'Floral Signet Ring', cat:'Rings', price:3200, old:4000, sku:'SJ-R003',
+    desc:'Inspired by Mughal garden motifs, this signet ring features a hand-engraved floral pattern on a flat-top band. A statement piece that pairs beautifully with traditional Pakistani attire or modern western wear.',
+    imgs:['https://images.unsplash.com/photo-1492219408393-f1e4b81a0e33?w=800&q=80','https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=200&q=80'],
+    sizes:['S / 6','M / 7','L / 8','XL / 9'], weight:'4.5g' },
+  n01: { name:'Crescent Moon Necklace', cat:'Necklaces', price:4200, old:5500, sku:'SJ-N001',
+    desc:'A delicate crescent moon pendant suspended on a fine 18-inch 925 silver chain. The pendant features a subtle hammered texture that gives it an artisanal quality. Inspired by the symbol on Pakistan\'s national flag.',
+    imgs:['https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&q=80','https://images.unsplash.com/photo-1631982690223-8aa4fc7a4c27?w=200&q=80','https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=200&q=80'],
+    sizes:['16 inch','18 inch','20 inch'], weight:'4.8g' },
+  n02: { name:'Pearl Drop Pendant', cat:'Necklaces', price:3800, sku:'SJ-N002',
+    desc:'A freshwater pearl suspended in a handcrafted 925 silver setting. The pearl\'s natural lustre is perfectly complemented by the polished silver, creating a timeless piece for special occasions.',
+    imgs:['https://images.unsplash.com/photo-1631982690223-8aa4fc7a4c27?w=800&q=80','https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=200&q=80'],
+    sizes:['16 inch','18 inch'], weight:'5.2g' },
+  n03: { name:'Layered Statement Piece', cat:'Necklaces', price:6200, old:7500, sku:'SJ-N003',
+    desc:'Three fine silver chains of varying lengths worn together to create an effortlessly layered look. Each chain features a different texture — smooth, twisted, and beaded — for visual depth.',
+    imgs:['https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&q=80','https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=200&q=80'],
+    sizes:['Set: 16/18/20 inch'], weight:'9.1g' },
+  b01: { name:'Woven Chain Bracelet', cat:'Bracelets', price:3500, sku:'SJ-B001',
+    desc:'A beautifully woven bracelet where fine silver threads are interlaced to create a fabric-like texture. Flexible, lightweight, and adjustable with a lobster clasp.',
+    imgs:['https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=800&q=80','https://images.unsplash.com/photo-1573408301185-9519f94f5d50?w=200&q=80'],
+    sizes:['6 inch','6.5 inch','7 inch','7.5 inch'], weight:'6.3g' },
+  b02: { name:'Charm Bangle', cat:'Bracelets', price:2600, sku:'SJ-B002',
+    desc:'A classic silver bangle adorned with three sterling silver charms — a star, crescent, and heart. A perfect everyday piece with sentimental meaning.',
+    imgs:['https://images.unsplash.com/photo-1573408301185-9519f94f5d50?w=800&q=80','https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=200&q=80'],
+    sizes:['Small (60mm)','Medium (64mm)','Large (68mm)'], weight:'8.0g' },
+  c01: { name:'Box Chain 18 inch', cat:'Chains', price:4800, sku:'SJ-C001',
+    desc:'A classic box-link chain in 925 sterling silver. 2mm wide with a secure lobster clasp. Versatile enough to wear alone or with any pendant from our collection.',
+    imgs:['https://images.unsplash.com/photo-1618060932014-4deda4932554?w=800&q=80','https://images.unsplash.com/photo-1576022132624-bf3c5dded12a?w=200&q=80'],
+    sizes:['16 inch','18 inch','20 inch','22 inch'], weight:'7.5g' },
+  c02: { name:'Figaro Link Chain', cat:'Chains', price:5500, old:7000, sku:'SJ-C002',
+    desc:'An elegant Figaro-style chain featuring alternating long and short links. 3mm wide, this chain is bold enough to make a statement on its own.',
+    imgs:['https://images.unsplash.com/photo-1576022132624-bf3c5dded12a?w=800&q=80','https://images.unsplash.com/photo-1618060932014-4deda4932554?w=200&q=80'],
+    sizes:['18 inch','20 inch','22 inch','24 inch'], weight:'10.2g' },
+  p01: { name:'Floral Panjzaab', cat:'Panjzaab', price:5200, old:6000, sku:'SJ-P001',
+    desc:'A traditional Pakistani panjzaab (hand harness) reimagined in 925 sterling silver. Features delicate floral motifs across all five finger rings, connected by fine chains to a central wrist band. Perfect for bridal and formal occasions.',
+    imgs:['https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=800&q=80','https://images.unsplash.com/photo-1574521342679-46dd5b3b5d37?w=200&q=80'],
+    sizes:['Small','Medium','Large'], weight:'18.5g' },
+  p02: { name:'Bridal Jhumar Set', cat:'Panjzaab', price:8500, sku:'SJ-P002',
+    desc:'A complete bridal panjzaab set featuring a jhumar-inspired design with cascading chains and floral endpoints. Crafted for the modern bride who wants a blend of tradition and contemporary refinement.',
+    imgs:['https://images.unsplash.com/photo-1574521342679-46dd5b3b5d37?w=800&q=80','https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=200&q=80'],
+    sizes:['Small','Medium','Large'], weight:'22.0g' },
+};
+
+// Load product from URL param
+const pid = new URLSearchParams(location.search).get('id') || 'r01';
+const p = PRODUCTS[pid] || PRODUCTS['r01'];
+
+// Update page
+document.title = `${p.name} — Silver Jewels`;
+document.getElementById('breadcrumb-name').textContent = p.name;
+document.getElementById('detailCat').textContent = p.cat;
+document.getElementById('detailName').textContent = p.name;
+document.getElementById('detailPrice').textContent = `Rs ${p.price.toLocaleString()}`;
+document.getElementById('detailSKU').textContent = p.sku;
+document.getElementById('detailDesc').textContent = p.desc;
+
+if (p.old) {
+  document.getElementById('detailOld').textContent = `Rs ${p.old.toLocaleString()}`;
+} else {
+  document.getElementById('detailOld').style.display = 'none';
+}
+
+// Update images
+if (p.imgs && p.imgs.length) {
+  document.getElementById('mainImg').src = p.imgs[0];
+  const thumbsEl = document.getElementById('thumbs');
+  thumbsEl.innerHTML = p.imgs.map((src, i) =>
+    `<img class="product-thumb${i===0?' active':''}" src="${src}" alt="View ${i+1}">`
+  ).join('');
+  // Re-bind thumb clicks
+  thumbsEl.querySelectorAll('.product-thumb').forEach(thumb => {
+    thumb.addEventListener('click', function() {
+      thumbsEl.querySelectorAll('.product-thumb').forEach(t => t.classList.remove('active'));
+      this.classList.add('active');
+      const mainImg = document.getElementById('mainImg');
+      mainImg.style.opacity = '0';
+      setTimeout(() => { mainImg.src = this.src; mainImg.style.opacity = '1'; }, 200);
+      mainImg.style.transition = 'opacity 0.3s ease';
+    });
+  });
+}
+
+// Update sizes
+const sizesEl = document.querySelector('.size-options');
+if (p.sizes) {
+  sizesEl.innerHTML = p.sizes.map((s, i) =>
+    `<button class="size-btn${i===0?' active':''}">${s}</button>`
+  ).join('');
+  sizesEl.querySelectorAll('.size-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      sizesEl.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+}
+
+// Add to cart button
+document.getElementById('addToCartBtn').addEventListener('click', () => {
+  const qty = parseInt(document.querySelector('.detail-qty-display')?.textContent) || 1;
+  const size = document.querySelector('.size-options .size-btn.active')?.textContent || '';
+  cart.add({
+    id: pid, name: p.name, price: p.price,
+    img: p.imgs[0], size, qty
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silver Jewels — Handcrafted Sterling Silver</title>
+  <meta name="description" content="Premium handcrafted sterling silver jewellery — rings, bracelets, chains, payal & necklaces.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">Silver<span>Jewels</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="nav-dropdown">
+      <a href="products.html">Products <i class="fas fa-chevron-down" style="font-size:.6rem;margin-left:4px;"></i></a>
+      <div class="dropdown-menu">
+        <a href="products.html?cat=rings">Rings</a>
+        <a href="products.html?cat=bracelets">Bracelets</a>
+        <a href="products.html?cat=chains">Chains</a>
+        <a href="products.html?cat=panjzaab">Panjzaab</a>
+        <a href="products.html?cat=necklaces">Necklaces</a>
+      </div>
+    </li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="nav-icon cart-btn" title="Cart">
+      <i class="fas fa-shopping-bag"></i>
+      <span class="cart-count" style="display:none;">0</span>
+    </a>
+  </div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="products.html">Products</a>
+  <a href="contact.html">Contact</a>
+  <a href="privacy.html">Privacy</a>
+  <div class="mobile-nav-sub">
+    <a href="products.html?cat=rings">Rings</a>
+    <a href="products.html?cat=bracelets">Bracelets</a>
+    <a href="products.html?cat=chains">Chains</a>
+    <a href="products.html?cat=panjzaab">Panjzaab</a>
+    <a href="products.html?cat=necklaces">Necklaces</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-img"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Handcrafted Sterling Silver</div>
+    <h1 class="hero-title">Wear Your<br><em>Story</em></h1>
+    <p class="hero-subtitle">Timeless silver jewellery crafted for the modern South Asian woman — rooted in tradition, refined for today.</p>
+    <div class="hero-cta">
+      <a href="products.html" class="btn btn-primary"><span>Shop Collection</span></a>
+      <a href="about.html" class="btn btn-outline">Our Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-band">
+  <div class="marquee-track">
+    <span class="marquee-item">925 Sterling Silver</span>
+    <span class="marquee-item">Free Shipping Over Rs 3000</span>
+    <span class="marquee-item">Handcrafted in Pakistan</span>
+    <span class="marquee-item">30-Day Returns</span>
+    <span class="marquee-item">Lifetime Polish Guarantee</span>
+    <span class="marquee-item">Custom Sizing Available</span>
+    <span class="marquee-item">925 Sterling Silver</span>
+    <span class="marquee-item">Free Shipping Over Rs 3000</span>
+    <span class="marquee-item">Handcrafted in Pakistan</span>
+    <span class="marquee-item">30-Day Returns</span>
+    <span class="marquee-item">Lifetime Polish Guarantee</span>
+    <span class="marquee-item">Custom Sizing Available</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="section" style="padding-left:0;padding-right:0;padding-top:0;">
+  <div class="section-header reveal" style="padding: 4rem 5% 3rem;">
+    <span class="section-eyebrow">Browse By Category</span>
+    <h2 class="section-title">Our Collections</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="categories-grid">
+    <a href="products.html?cat=rings" class="category-card reveal">
+      <img class="category-img" src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80" alt="Rings">
+      <div class="category-overlay">
+        <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+        <span class="category-name">Rings</span>
+        <span class="category-count">12 Designs</span>
+      </div>
+    </a>
+    <a href="products.html?cat=bracelets" class="category-card reveal reveal-delay-1">
+      <img class="category-img" src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=800&q=80" alt="Bracelets">
+      <div class="category-overlay">
+        <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+        <span class="category-name">Bracelets</span>
+        <span class="category-count">8 Designs</span>
+      </div>
+    </a>
+    <a href="products.html?cat=necklaces" class="category-card reveal reveal-delay-2">
+      <img class="category-img" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&q=80" alt="Necklaces">
+      <div class="category-overlay">
+        <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+        <span class="category-name">Necklaces</span>
+        <span class="category-count">10 Designs</span>
+      </div>
+    </a>
+    <a href="products.html?cat=chains" class="category-card reveal reveal-delay-3">
+      <img class="category-img" src="https://images.unsplash.com/photo-1573408301185-9519f94f5d50?w=800&q=80" alt="Chains">
+      <div class="category-overlay">
+        <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+        <span class="category-name">Chains</span>
+        <span class="category-count">9 Designs</span>
+      </div>
+    </a>
+    <a href="products.html?cat=panjzaab" class="category-card reveal reveal-delay-4">
+      <img class="category-img" src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=800&q=80" alt="Panjzaab">
+      <div class="category-overlay">
+        <div class="category-arrow"><i class="fas fa-arrow-right"></i></div>
+        <span class="category-name">Panjzaab</span>
+        <span class="category-count">6 Designs</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="section">
+  <div class="section-header reveal">
+    <span class="section-eyebrow">Curated Selection</span>
+    <h2 class="section-title">Best Sellers</h2>
+    <div class="section-line"></div>
+    <p class="section-desc">Our most-loved pieces, each crafted with 925 sterling silver and finished by hand.</p>
+  </div>
+  <div class="products-grid">
+
+    <!-- Product 1 -->
+    <div class="product-card reveal" data-cat="rings" data-id="r01" data-name="Luna Band Ring" data-price="2800">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80" alt="Luna Band Ring">
+        <span class="product-badge new">New</span>
+        <button class="product-wishlist"><i class="fas fa-heart"></i></button>
+        <div class="product-actions">
+          <a href="product-detail.html?id=r01" class="product-action-btn"><i class="fas fa-eye"></i> View</a>
+          <button class="product-action-btn add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Rings</div>
+        <div class="product-name">Luna Band Ring</div>
+        <div class="product-price">
+          <span class="price-current">Rs 2,800</span>
+          <span class="price-old">Rs 3,500</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card reveal reveal-delay-1" data-cat="necklaces" data-id="n01" data-name="Crescent Moon Necklace" data-price="4200">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80" alt="Crescent Necklace">
+        <span class="product-badge">Sale</span>
+        <button class="product-wishlist"><i class="fas fa-heart"></i></button>
+        <div class="product-actions">
+          <a href="product-detail.html?id=n01" class="product-action-btn"><i class="fas fa-eye"></i> View</a>
+          <button class="product-action-btn add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Necklaces</div>
+        <div class="product-name">Crescent Moon Necklace</div>
+        <div class="product-price">
+          <span class="price-current">Rs 4,200</span>
+          <span class="price-old">Rs 5,500</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card reveal reveal-delay-2" data-cat="bracelets" data-id="b01" data-name="Woven Chain Bracelet" data-price="3500">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600&q=80" alt="Chain Bracelet">
+        <button class="product-wishlist"><i class="fas fa-heart"></i></button>
+        <div class="product-actions">
+          <a href="product-detail.html?id=b01" class="product-action-btn"><i class="fas fa-eye"></i> View</a>
+          <button class="product-action-btn add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Bracelets</div>
+        <div class="product-name">Woven Chain Bracelet</div>
+        <div class="product-price">
+          <span class="price-current">Rs 3,500</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card reveal reveal-delay-3" data-cat="panjzaab" data-id="p01" data-name="Floral Panjzaab" data-price="5200">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=600&q=80" alt="Floral Panjzaab">
+        <span class="product-badge new">New</span>
+        <button class="product-wishlist"><i class="fas fa-heart"></i></button>
+        <div class="product-actions">
+          <a href="product-detail.html?id=p01" class="product-action-btn"><i class="fas fa-eye"></i> View</a>
+          <button class="product-action-btn add-to-cart"><i class="fas fa-bag-shopping"></i> Add</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Panjzaab</div>
+        <div class="product-name">Floral Panjzaab</div>
+        <div class="product-price">
+          <span class="price-current">Rs 5,200</span>
+          <span class="price-old">Rs 6,000</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div style="text-align:center;margin-top:3rem;" class="reveal">
+    <a href="products.html" class="btn btn-dark">View All Products</a>
+  </div>
+</section>
+
+<!-- FEATURES BAR -->
+<div class="features-bar">
+  <div class="feature-item reveal">
+    <span class="feature-icon"><i class="fas fa-shield-halved"></i></span>
+    <div class="feature-title">925 Certified Silver</div>
+    <div class="feature-desc">Every piece hallmarked & certified</div>
+  </div>
+  <div class="feature-item reveal reveal-delay-1">
+    <span class="feature-icon"><i class="fas fa-truck-fast"></i></span>
+    <div class="feature-title">Free Delivery</div>
+    <div class="feature-desc">On orders above Rs 3,000</div>
+  </div>
+  <div class="feature-item reveal reveal-delay-2">
+    <span class="feature-icon"><i class="fas fa-rotate-left"></i></span>
+    <div class="feature-title">30-Day Returns</div>
+    <div class="feature-desc">Hassle-free return policy</div>
+  </div>
+  <div class="feature-item reveal reveal-delay-3">
+    <span class="feature-icon"><i class="fas fa-gem"></i></span>
+    <div class="feature-title">Lifetime Polish</div>
+    <div class="feature-desc">Free re-polish for life</div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials">
+  <div class="section-header reveal">
+    <span class="section-eyebrow">What They Say</span>
+    <h2 class="section-title">Loved by Customers</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"The quality of the silver is exceptional. I've been wearing the Luna ring every day for 3 months and it still looks brand new. Absolutely love it."</p>
+      <div class="testimonial-author">Sana Malik</div>
+      <div class="testimonial-location">Lahore, Pakistan</div>
+    </div>
+    <div class="testimonial-card reveal reveal-delay-1">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"Ordered the panjzaab for my wedding and received so many compliments. The craftsmanship is unbelievable at this price. Will definitely order again!"</p>
+      <div class="testimonial-author">Fatima Raza</div>
+      <div class="testimonial-location">Karachi, Pakistan</div>
+    </div>
+    <div class="testimonial-card reveal reveal-delay-2">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"Fast delivery, beautiful packaging, and the necklace is even more stunning in person. Silver Jewels has become my go-to for gifting."</p>
+      <div class="testimonial-author">Ayesha Khan</div>
+      <div class="testimonial-location">Islamabad, Pakistan</div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="reveal">
+    <h2 class="newsletter-title">Join Our <em>Inner Circle</em></h2>
+    <p class="newsletter-sub">Be the first to know about new arrivals, exclusive offers and style guides.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">Silver<span>Jewels</span></div>
+      <p class="footer-about">Handcrafted sterling silver jewellery rooted in South Asian tradition. Every piece tells a story of artistry, heritage and timeless beauty.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/923001234567" class="social-link" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="social-link" title="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="social-link" title="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">All Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Collections</div>
+      <div class="footer-links">
+        <a href="products.html?cat=rings">Rings</a>
+        <a href="products.html?cat=bracelets">Bracelets</a>
+        <a href="products.html?cat=chains">Chains</a>
+        <a href="products.html?cat=panjzaab">Panjzaab</a>
+        <a href="products.html?cat=necklaces">Necklaces</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Get In Touch</div>
+      <div class="footer-contact-item">
+        <i class="fas fa-location-dot"></i>
+        <span>Hussain Agahi Bazaar, Multan, Punjab, Pakistan</span>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-phone"></i>
+        <span>+92 300 123 4567</span>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-envelope"></i>
+        <span>hello@silverjewels.pk</span>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-clock"></i>
+        <span>Mon–Sat: 10am – 8pm</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 SilverJewels. All rights reserved.</div>
+    <div class="footer-bottom-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Shipping Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay"></div>
+<div class="cart-sidebar">
+  <div class="cart-header">
+    <div class="cart-title">Your Cart</div>
+    <button class="cart-close"><i class="fas fa-xmark"></i></button>
+  </div>
+  <div class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-subtotal">
+      <span>Subtotal</span>
+      <span class="cart-subtotal-amount">Rs 0</span>
+    </div>
+    <a href="#" class="cart-checkout">Proceed to Checkout</a>
+  </div>
+</div>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <span class="whatsapp-tooltip">Chat with us</span>
+  <a href="https://wa.me/923001234567" target="_blank" class="whatsapp-btn" title="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- TOAST CONTAINER -->
+<div class="toast-container"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
